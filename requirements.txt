@@ -2,7 +2,7 @@
 # The Python Worker is managed by Azure Functions platform
 # Manually managing azure-functions-worker may cause unexpected issues
 azure-functions
-cryptography~=45.0.4
+cryptography~=50.0.4
 azure-identity~=1.23.0
 certifi~=2026.10.19
 jmespath~=1.0.1
